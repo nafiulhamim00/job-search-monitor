@@ -1,66 +1,6 @@
 {
-  "generated_at": "2026-11-21T15:11:07.991454+00:00",
+  "generated_at": "2026-11-22T15:08:40.761473+00:00",
   "postings": [
-    {
-      "source": "FINN",
-      "title": "Principal Agentic AI Expert",
-      "company": "Equinor ASA",
-      "location": "Sandsli",
-      "url": "https://www.finn.no/job/ad/480372982",
-      "deadline": "2026-11-18",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer",
-        "Cloud Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-06"
-    },
-    {
-      "source": "FINN",
-      "title": "Data Scientist - Agentic AI",
-      "company": "Equinor ASA",
-      "location": "Sandsli",
-      "url": "https://www.finn.no/job/ad/480371482",
-      "deadline": "2026-11-18",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer",
-        "Cloud Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-06"
-    },
-    {
-      "source": "NAV",
-      "title": "Data Scientist - Agentic AI",
-      "company": "Equinor ASA",
-      "location": "Sandsli",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/2d67e6f8-479e-477e-bef4-7e0bc9004b07",
-      "deadline": "2026-11-18",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer"
-      ],
-      "first_seen": "2026-11-10"
-    },
-    {
-      "source": "NAV",
-      "title": "Principal Agentic AI Expert",
-      "company": "Equinor ASA",
-      "location": "Sandsli",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/6d3bfe30-356f-4ac8-acb8-e2ef7d744ade",
-      "deadline": "2026-11-18",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer"
-      ],
-      "first_seen": "2026-11-11"
-    },
     {
       "source": "NAV",
       "title": "PhD Candidate in Cybersecurity Challenges in Maritime AI",
@@ -146,20 +86,6 @@
         "Cloud Engineer"
       ],
       "first_seen": "2026-11-03"
-    },
-    {
-      "source": "NAV",
-      "title": "Are you passionate about cyber security and eager to build a career in one of the world's leading technology companies?",
-      "company": "ABB AS",
-      "location": "Stord",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f18a6234-3cba-46f8-ad7c-7b8139d8a67d",
-      "deadline": "2026-11-24",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer"
-      ],
-      "first_seen": "2026-11-05"
     },
     {
       "source": "FINN",
@@ -540,6 +466,20 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-10-22"
+    },
+    {
+      "source": "NAV",
+      "title": "Are you passionate about cyber security and eager to build a career in one of the world's leading technology companies?",
+      "company": "ABB AS",
+      "location": "Stord",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f18a6234-3cba-46f8-ad7c-7b8139d8a67d",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer"
+      ],
+      "first_seen": "2026-11-05"
     },
     {
       "source": "NAV",
