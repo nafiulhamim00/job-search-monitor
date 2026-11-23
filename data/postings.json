@@ -1,20 +1,6 @@
 {
-  "generated_at": "2026-11-22T15:08:40.761473+00:00",
+  "generated_at": "2026-11-23T19:03:53.650528+00:00",
   "postings": [
-    {
-      "source": "NAV",
-      "title": "PhD Candidate in Cybersecurity Challenges in Maritime AI",
-      "company": "NTNU - Norwegian University of Science and Technology",
-      "location": "Ålesund",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b3495126-a761-44c2-856b-2c4b8294bca4",
-      "deadline": "2026-11-19",
-      "job_type": "Temporary",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cybersecurity Engineer"
-      ],
-      "first_seen": "2026-10-19"
-    },
     {
       "source": "NAV",
       "title": "Vil du være spydspissen i utviklingen av en mer datadrevet, proaktiv og AI-støttet finansfunksjon?",
@@ -103,6 +89,20 @@
       "first_seen": "2026-11-09"
     },
     {
+      "source": "NAV",
+      "title": "Are you passionate about cyber security and eager to build a career in one of the world's leading technology companies?",
+      "company": "ABB AS",
+      "location": "Stord",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f18a6234-3cba-46f8-ad7c-7b8139d8a67d",
+      "deadline": "2026-11-24",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer"
+      ],
+      "first_seen": "2026-11-05"
+    },
+    {
       "source": "FINN",
       "title": "Data Engineer romdomenet",
       "company": "Etterretningstjenesten",
@@ -145,6 +145,23 @@
         "Kubernetes"
       ],
       "first_seen": "2026-10-15"
+    },
+    {
+      "source": "FINN",
+      "title": "Software & Platform Engineer",
+      "company": "Defendable AS",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/480193204",
+      "deadline": "2026-11-27",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-11-04"
     },
     {
       "source": "NAV",
@@ -250,6 +267,22 @@
     },
     {
       "source": "FINN",
+      "title": "AI & Software Engineers",
+      "company": "Ignite",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/480114534",
+      "deadline": "2026-11-30",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-11-23"
+    },
+    {
+      "source": "FINN",
       "title": "Lead Architect - Service & Cloud",
       "company": "HMH",
       "location": "Kristiansand S",
@@ -311,6 +344,20 @@
     },
     {
       "source": "NAV",
+      "title": "Squarehead is looking for a Security Engineer to help harden and secure the embedded systems!",
+      "company": "Squarehead Technology",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/5237e649-663a-4de0-8eda-b688865349d5",
+      "deadline": "2026-12-06",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-11-23"
+    },
+    {
+      "source": "NAV",
       "title": "Vil du skape forretningsmuligheter innenfor data, analytics, AI og engineering?",
       "company": "NOVA",
       "location": "Kristiansand S",
@@ -348,6 +395,7 @@
       "english_ok": true,
       "matched_keywords": [
         "AI Engineer",
+        "Cloud Engineer",
         "DevOps Engineer",
         "Platform Engineer"
       ],
@@ -466,20 +514,6 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-10-22"
-    },
-    {
-      "source": "NAV",
-      "title": "Are you passionate about cyber security and eager to build a career in one of the world's leading technology companies?",
-      "company": "ABB AS",
-      "location": "Stord",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f18a6234-3cba-46f8-ad7c-7b8139d8a67d",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer"
-      ],
-      "first_seen": "2026-11-05"
     },
     {
       "source": "NAV",
@@ -1261,23 +1295,6 @@
     },
     {
       "source": "FINN",
-      "title": "Software & Platform Engineer",
-      "company": "Defendable AS",
-      "location": "Oslo",
-      "url": "https://www.finn.no/job/ad/480193204",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer",
-        "Cloud Engineer",
-        "DevOps Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-04"
-    },
-    {
-      "source": "FINN",
       "title": "Senior Cloud Engineer",
       "company": "Capgemini Norge AS",
       "location": "Oslo",
@@ -1457,8 +1474,8 @@
     {
       "source": "NAV",
       "title": "Platform Engineer – Core Automation",
-      "company": "Fornebu",
-      "location": "Trondheim",
+      "company": "Telenor Norge",
+      "location": "Fornebu",
       "url": "https://arbeidsplassen.nav.no/stillinger/stilling/65af5209-d985-4055-bb4e-b6e6b5a65cd3",
       "deadline": null,
       "job_type": "Full-time",
@@ -1539,6 +1556,20 @@
         "AI Engineer"
       ],
       "first_seen": "2026-11-20"
+    },
+    {
+      "source": "NAV",
+      "title": "Bli en del av Accentures AI-satsing og utvikle løsninger som betyr noe. Vi utdanner deg til AI Developer på 6 uker!",
+      "company": "AW Academy i samarbeid med Accenture",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/33d255bc-6e7d-4c7a-b2f0-d4afaad88ebf",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-11-23"
     }
   ]
 }
