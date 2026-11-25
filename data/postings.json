@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T18:44:19.083312+00:00",
+  "generated_at": "2026-11-25T17:52:49.261263+00:00",
   "postings": [
     {
       "source": "NAV",
@@ -148,22 +148,6 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-11-04"
-    },
-    {
-      "source": "NAV",
-      "title": "Software \\& Platform Engineer",
-      "company": "Defendable AS",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/a88d6ff0-60f3-49f8-8353-6020f5795a50",
-      "deadline": "2026-11-27",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer",
-        "DevOps Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-05"
     },
     {
       "source": "NAV",
@@ -575,6 +559,22 @@
         "AI Engineer"
       ],
       "first_seen": "2026-11-24"
+    },
+    {
+      "source": "NAV",
+      "title": "Software \\& Platform Engineer",
+      "company": "Defendable AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/a88d6ff0-60f3-49f8-8353-6020f5795a50",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-11-05"
     },
     {
       "source": "NAV",
@@ -1612,7 +1612,8 @@
       "job_type": "Full-time",
       "english_ok": true,
       "matched_keywords": [
-        "AI Engineer"
+        "AI Engineer",
+        "DevOps Engineer"
       ],
       "first_seen": "2026-11-23"
     },
