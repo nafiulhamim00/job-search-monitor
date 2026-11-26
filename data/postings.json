@@ -1,50 +1,6 @@
 {
-  "generated_at": "2026-11-25T17:52:49.261263+00:00",
+  "generated_at": "2026-11-26T17:37:04.158875+00:00",
   "postings": [
-    {
-      "source": "NAV",
-      "title": "As System Manager Data Solutions, you will connect business, engineering, security, operations and vendors, translati...",
-      "company": "Statkraft",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/d69c8553-cff2-4b33-8735-186c88cb07f7",
-      "deadline": "2026-11-22",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer"
-      ],
-      "first_seen": "2026-10-27"
-    },
-    {
-      "source": "NAV",
-      "title": "Drive Data Platform Innovation at Statkraft",
-      "company": "Statkraft AS",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b14570f1-6a6f-4cef-8e2b-52ab8cf03d21",
-      "deadline": "2026-11-22",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-10-27"
-    },
-    {
-      "source": "NAV",
-      "title": "Har du lyst til å kombinere operativt arbeid med prosessforbedring, teknologi og AI?",
-      "company": "Formue",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/560a81d7-b86e-4616-9a14-df94f6e7a9c3",
-      "deadline": "2026-11-22",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-11"
-    },
     {
       "source": "FINN",
       "title": "Cyber Security Engineer",
@@ -148,6 +104,22 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-11-04"
+    },
+    {
+      "source": "NAV",
+      "title": "Software \\& Platform Engineer",
+      "company": "Defendable AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/a88d6ff0-60f3-49f8-8353-6020f5795a50",
+      "deadline": "2026-11-27",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-11-05"
     },
     {
       "source": "NAV",
@@ -559,22 +531,6 @@
         "AI Engineer"
       ],
       "first_seen": "2026-11-24"
-    },
-    {
-      "source": "NAV",
-      "title": "Software \\& Platform Engineer",
-      "company": "Defendable AS",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/a88d6ff0-60f3-49f8-8353-6020f5795a50",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer",
-        "DevOps Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-05"
     },
     {
       "source": "NAV",
