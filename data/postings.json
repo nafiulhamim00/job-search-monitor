@@ -1,49 +1,6 @@
 {
-  "generated_at": "2026-11-27T17:19:38.211283+00:00",
+  "generated_at": "2026-11-28T16:01:33.957211+00:00",
   "postings": [
-    {
-      "source": "FINN",
-      "title": "Cyber Security Engineer",
-      "company": "ABB AS",
-      "location": "Stord",
-      "url": "https://www.finn.no/job/ad/480186853",
-      "deadline": "2026-11-24",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer"
-      ],
-      "first_seen": "2026-11-03"
-    },
-    {
-      "source": "FINN",
-      "title": "Data Scientist - Industrial Data & Analytics",
-      "company": "SLB Kristiansand",
-      "location": "Kristiansand S",
-      "url": "https://www.finn.no/job/ad/478573574",
-      "deadline": "2026-11-24",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-09"
-    },
-    {
-      "source": "NAV",
-      "title": "Are you passionate about cyber security and eager to build a career in one of the world's leading technology companies?",
-      "company": "ABB AS",
-      "location": "Stord",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f18a6234-3cba-46f8-ad7c-7b8139d8a67d",
-      "deadline": "2026-11-24",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer"
-      ],
-      "first_seen": "2026-11-05"
-    },
     {
       "source": "FINN",
       "title": "Data Engineer romdomenet",
@@ -139,62 +96,47 @@
     },
     {
       "source": "NAV",
-      "title": "Senior Software Engineer – build autonomous AI workflows at Crunched",
-      "company": "Crunched Tech AS",
+      "title": "Do you want to help shape how Nordic navigates AI, data, privacy and cyber resilience regulation?",
+      "company": "Nordic Semiconductor",
       "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/13e00d52-a712-4730-a3a6-fd5188827c68",
-      "deadline": "2026-11-30",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f15a1bfa-46c3-430b-8ae7-bac419007443",
+      "deadline": "2026-11-29",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-11-06"
+    },
+    {
+      "source": "NAV",
+      "title": "Vil du bygge sikre AI-løsninger som kjører der dataene faktisk er?",
+      "company": "Radionor Communications AS",
+      "location": "Trondheim",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/bf2ef43a-4b69-4ec5-a246-8ce2689a087b",
+      "deadline": "2026-11-29",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "DevOps Engineer",
+        "Kubernetes"
+      ],
+      "first_seen": "2026-11-09"
+    },
+    {
+      "source": "NAV",
+      "title": "Tech Lead/Lead AI Engineer",
+      "company": "BEWI Group Functions Norway",
+      "location": "Trondheim",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/e8b7a433-22d4-4ad6-ad47-33e278f24c98",
+      "deadline": "2026-11-29",
       "job_type": "Full-time",
       "english_ok": true,
       "matched_keywords": [
         "AI Engineer"
       ],
-      "first_seen": "2026-11-02"
-    },
-    {
-      "source": "NAV",
-      "title": "Software Engineer – Data & Core Platform | Oslo",
-      "company": "Your Headway AS",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/9d82a726-49d7-4868-93df-8c3b518eca07",
-      "deadline": "2026-11-30",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer",
-        "Cloud Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-02"
-    },
-    {
-      "source": "NAV",
-      "title": "Senior Cybersecurity & Incident Response Lead – Dintero",
-      "company": "Dintero AS",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/a09f2385-3f6d-4e62-ba9f-0e89d8e5327e",
-      "deadline": "2026-11-30",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer",
-        "Cybersecurity Engineer"
-      ],
-      "first_seen": "2026-11-02"
-    },
-    {
-      "source": "NAV",
-      "title": "Help shape the next generation of security",
-      "company": "Telenor ASA",
-      "location": "Fornebu",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/88194904-3484-4341-b5c8-598db7ba90b2",
-      "deadline": "2026-11-30",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cybersecurity Engineer"
-      ],
-      "first_seen": "2026-11-17"
+      "first_seen": "2026-11-16"
     },
     {
       "source": "FINN",
@@ -507,46 +449,62 @@
     },
     {
       "source": "NAV",
-      "title": "Do you want to help shape how Nordic navigates AI, data, privacy and cyber resilience regulation?",
-      "company": "Nordic Semiconductor",
+      "title": "Senior Software Engineer – build autonomous AI workflows at Crunched",
+      "company": "Crunched Tech AS",
       "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f15a1bfa-46c3-430b-8ae7-bac419007443",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cybersecurity Engineer"
-      ],
-      "first_seen": "2026-11-06"
-    },
-    {
-      "source": "NAV",
-      "title": "Vil du bygge sikre AI-løsninger som kjører der dataene faktisk er?",
-      "company": "Radionor Communications AS",
-      "location": "Trondheim",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/bf2ef43a-4b69-4ec5-a246-8ce2689a087b",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer",
-        "Kubernetes"
-      ],
-      "first_seen": "2026-11-09"
-    },
-    {
-      "source": "NAV",
-      "title": "Tech Lead/Lead AI Engineer",
-      "company": "BEWI Group Functions Norway",
-      "location": "Trondheim",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/e8b7a433-22d4-4ad6-ad47-33e278f24c98",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/13e00d52-a712-4730-a3a6-fd5188827c68",
       "deadline": null,
       "job_type": "Full-time",
       "english_ok": true,
       "matched_keywords": [
         "AI Engineer"
       ],
-      "first_seen": "2026-11-16"
+      "first_seen": "2026-11-02"
+    },
+    {
+      "source": "NAV",
+      "title": "Software Engineer – Data & Core Platform | Oslo",
+      "company": "Your Headway AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/9d82a726-49d7-4868-93df-8c3b518eca07",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-11-02"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior Cybersecurity & Incident Response Lead – Dintero",
+      "company": "Dintero AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/a09f2385-3f6d-4e62-ba9f-0e89d8e5327e",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-11-02"
+    },
+    {
+      "source": "NAV",
+      "title": "Help shape the next generation of security",
+      "company": "Telenor ASA",
+      "location": "Fornebu",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/88194904-3484-4341-b5c8-598db7ba90b2",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-11-17"
     },
     {
       "source": "NAV",
