@@ -1,22 +1,6 @@
 {
-  "generated_at": "2026-11-29T16:04:43.988764+00:00",
+  "generated_at": "2026-11-30T20:01:52.919526+00:00",
   "postings": [
-    {
-      "source": "FINN",
-      "title": "Product Security Engineer",
-      "company": "Vend",
-      "location": "Oslo",
-      "url": "https://www.finn.no/job/ad/481384961",
-      "deadline": "2026-11-26",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer",
-        "Kubernetes",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-20"
-    },
     {
       "source": "NAV",
       "title": "Senior Python-utvikler med Kubernetes-erfaring til fornybar energi",
@@ -218,17 +202,19 @@
     },
     {
       "source": "NAV",
-      "title": "AI Lead -- Shape the Future of AI at Sensio",
-      "company": "Sensio AS",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/07313fa2-0e8c-463b-9be8-147979cf0384",
-      "deadline": "2026-12-02",
+      "title": "Are you the Lead Architect to strengthen HMH's technical direction and software architecture of our SeaBridge platform",
+      "company": "HMH",
+      "location": "Kristiansand S",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/cd95ed64-b784-4821-8da5-284288a14152",
+      "deadline": "2026-12-01",
       "job_type": "Full-time",
       "english_ok": true,
       "matched_keywords": [
-        "AI Engineer"
+        "Cloud Engineer",
+        "Cybersecurity Engineer",
+        "DevOps Engineer"
       ],
-      "first_seen": "2026-11-13"
+      "first_seen": "2026-11-16"
     },
     {
       "source": "NAV",
@@ -317,6 +303,20 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-11-24"
+    },
+    {
+      "source": "NAV",
+      "title": "Vi søker seniorutviklere og Data Engineers til sterke fagmiljøer i Bergen.",
+      "company": "de Lange Tech & Executive Search",
+      "location": "Bergen",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/c63855a3-1ec5-4af5-ba18-1a969e0ab6d5",
+      "deadline": "2026-12-10",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer"
+      ],
+      "first_seen": "2026-11-30"
     },
     {
       "source": "FINN",
@@ -433,6 +433,20 @@
       "first_seen": "2026-10-22"
     },
     {
+      "source": "NAV",
+      "title": "Director Of Tech Security",
+      "company": "Headquarter Oslo - Strawberry",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/dbc66d9a-1e79-4d81-981a-0fd13bc513c6",
+      "deadline": "2026-12-31",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
       "source": "FINN",
       "title": "Senior Data Scientist",
       "company": "Vend",
@@ -477,6 +491,79 @@
       "first_seen": "2026-11-24"
     },
     {
+      "source": "FINN",
+      "title": "AI Developer",
+      "company": "Vard Group AS",
+      "location": "Ålesund",
+      "url": "https://www.finn.no/job/ad/482038775",
+      "deadline": "2027-01-11",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "source": "FINN",
+      "title": "AI Analyst",
+      "company": "Vard Group AS",
+      "location": "Ålesund",
+      "url": "https://www.finn.no/job/ad/482039053",
+      "deadline": "2027-01-11",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "source": "NAV",
+      "title": "AI Developer",
+      "company": "Vard Group AS",
+      "location": "Ålesund",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/5444c155-1b61-466d-ad88-8c0db6f95f6a",
+      "deadline": "2027-01-11",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "source": "NAV",
+      "title": "AI Analyst",
+      "company": "Vard Group AS",
+      "location": "Ålesund",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/6a3a7a7c-fc61-4f49-8156-886a79af67dd",
+      "deadline": "2027-01-11",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "source": "NAV",
+      "title": "AI Lead -- Shape the Future of AI at Sensio",
+      "company": "Sensio AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/07313fa2-0e8c-463b-9be8-147979cf0384",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-11-13"
+    },
+    {
       "source": "NAV",
       "title": "Tech Lead/Lead AI Engineer",
       "company": "BEWI Group Functions Norway",
@@ -487,22 +574,6 @@
       "english_ok": true,
       "matched_keywords": [
         "AI Engineer"
-      ],
-      "first_seen": "2026-11-16"
-    },
-    {
-      "source": "NAV",
-      "title": "Are you the Lead Architect to strengthen HMH's technical direction and software architecture of our SeaBridge platform",
-      "company": "HMH",
-      "location": "Kristiansand S",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/cd95ed64-b784-4821-8da5-284288a14152",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer",
-        "Cybersecurity Engineer",
-        "DevOps Engineer"
       ],
       "first_seen": "2026-11-16"
     },
@@ -1572,6 +1643,54 @@
         "AI Engineer"
       ],
       "first_seen": "2026-11-27"
+    },
+    {
+      "source": "FINN",
+      "title": "Backend & Cloud Engineer",
+      "company": "Netlight AS",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482059887",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Cybersecurity Engineer",
+        "DevOps Engineer",
+        "Kubernetes",
+        "Platform Engineer",
+        "Terraform"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "source": "NAV",
+      "title": "Vil du bygge smartere prosesser med automasjon og AI?",
+      "company": "VILLOID",
+      "location": "Sandefjord",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/bfa75773-655a-46cf-9ef8-5a350af6b5a2",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "source": "NAV",
+      "title": "Vil du modernisere dataplattformen i en voksende nordisk bank? Lea Bank søker Senior Data Engineer (Søk uten CV og søknadsbrev)",
+      "company": "Ansettr",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/47a7f93a-7ed6-4521-8a77-ef247509d9b2",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "DevOps Engineer"
+      ],
+      "first_seen": "2026-11-30"
     }
   ]
 }
