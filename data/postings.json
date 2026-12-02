@@ -1,69 +1,6 @@
 {
-  "generated_at": "2026-11-30T20:01:52.919526+00:00",
+  "generated_at": "2026-12-02T04:07:16.258604+00:00",
   "postings": [
-    {
-      "source": "NAV",
-      "title": "Senior Python-utvikler med Kubernetes-erfaring til fornybar energi",
-      "company": "Randstad Digital AS",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f4cb6a22-178f-4cb1-8a24-986405bce849",
-      "deadline": "2026-11-27",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Kubernetes"
-      ],
-      "first_seen": "2026-10-15"
-    },
-    {
-      "source": "FINN",
-      "title": "Software & Platform Engineer",
-      "company": "Defendable AS",
-      "location": "Oslo",
-      "url": "https://www.finn.no/job/ad/480193204",
-      "deadline": "2026-11-27",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer",
-        "Cloud Engineer",
-        "DevOps Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-04"
-    },
-    {
-      "source": "NAV",
-      "title": "Software \\& Platform Engineer",
-      "company": "Defendable AS",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/a88d6ff0-60f3-49f8-8353-6020f5795a50",
-      "deadline": "2026-11-27",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer",
-        "DevOps Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-05"
-    },
-    {
-      "source": "FINN",
-      "title": "Senior Security Engineers and Technical Advisors",
-      "company": "Defendable AS",
-      "location": "Oslo",
-      "url": "https://www.finn.no/job/ad/480193096",
-      "deadline": "2026-11-27",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer",
-        "Cloud Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-04"
-    },
     {
       "source": "NAV",
       "title": "Do you want to help shape how Nordic navigates AI, data, privacy and cyber resilience regulation?",
@@ -215,6 +152,20 @@
         "DevOps Engineer"
       ],
       "first_seen": "2026-11-16"
+    },
+    {
+      "source": "NAV",
+      "title": "AI Lead -- Shape the Future of AI at Sensio",
+      "company": "Sensio AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/07313fa2-0e8c-463b-9be8-147979cf0384",
+      "deadline": "2026-12-02",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-11-13"
     },
     {
       "source": "NAV",
@@ -442,6 +393,7 @@
       "job_type": "Full-time",
       "english_ok": true,
       "matched_keywords": [
+        "Cloud Engineer",
         "Cybersecurity Engineer"
       ],
       "first_seen": "2026-11-30"
@@ -489,6 +441,67 @@
         "AI Engineer"
       ],
       "first_seen": "2026-11-24"
+    },
+    {
+      "source": "FINN",
+      "title": "Data Scientist",
+      "company": "Vend",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482153793",
+      "deadline": "2027-01-04",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-02"
+    },
+    {
+      "source": "FINN",
+      "title": "Data Scientist",
+      "company": "Vend",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482149373",
+      "deadline": "2027-01-04",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-02"
+    },
+    {
+      "source": "FINN",
+      "title": "Data Scientist",
+      "company": "Vend",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482149370",
+      "deadline": "2027-01-04",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-02"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior Data Engineer",
+      "company": "Head Energy Consulting AS",
+      "location": "Stavanger",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/71d6aef2-4263-4311-aa67-030728eec13e",
+      "deadline": "2027-01-06",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-02"
     },
     {
       "source": "FINN",
@@ -548,20 +561,6 @@
         "AI Engineer"
       ],
       "first_seen": "2026-11-30"
-    },
-    {
-      "source": "NAV",
-      "title": "AI Lead -- Shape the Future of AI at Sensio",
-      "company": "Sensio AS",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/07313fa2-0e8c-463b-9be8-147979cf0384",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer"
-      ],
-      "first_seen": "2026-11-13"
     },
     {
       "source": "NAV",
@@ -1691,6 +1690,20 @@
         "DevOps Engineer"
       ],
       "first_seen": "2026-11-30"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior Data Engineer - Stavanger",
+      "company": "Webstep",
+      "location": "Stavanger",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/c0f560c1-806b-4b42-8adf-8e7cff2f5855",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-02"
     }
   ]
 }
