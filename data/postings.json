@@ -1,50 +1,6 @@
 {
-  "generated_at": "2026-12-02T04:07:16.258604+00:00",
+  "generated_at": "2026-12-03T08:48:03.303995+00:00",
   "postings": [
-    {
-      "source": "NAV",
-      "title": "Do you want to help shape how Nordic navigates AI, data, privacy and cyber resilience regulation?",
-      "company": "Nordic Semiconductor",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f15a1bfa-46c3-430b-8ae7-bac419007443",
-      "deadline": "2026-11-29",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cybersecurity Engineer"
-      ],
-      "first_seen": "2026-11-06"
-    },
-    {
-      "source": "NAV",
-      "title": "Vil du bygge sikre AI-løsninger som kjører der dataene faktisk er?",
-      "company": "Radionor Communications AS",
-      "location": "Trondheim",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/bf2ef43a-4b69-4ec5-a246-8ce2689a087b",
-      "deadline": "2026-11-29",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer",
-        "DevOps Engineer",
-        "Kubernetes"
-      ],
-      "first_seen": "2026-11-09"
-    },
-    {
-      "source": "NAV",
-      "title": "Vil du skape verdi med AI og data -- fra behov til løsning?",
-      "company": "Deloitte",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/cb0536d2-61bd-469e-9719-d41a4617ca6b",
-      "deadline": "2026-11-29",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer"
-      ],
-      "first_seen": "2026-11-29"
-    },
     {
       "source": "FINN",
       "title": "AI & Software Engineers",
@@ -385,6 +341,20 @@
     },
     {
       "source": "NAV",
+      "title": "Master Data Engineer",
+      "company": "Headquarter Oslo - Strawberry",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/5f42b1cc-aa63-4d3b-8a66-d3285ac48c25",
+      "deadline": "2026-12-27",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-03"
+    },
+    {
+      "source": "NAV",
       "title": "Director Of Tech Security",
       "company": "Headquarter Oslo - Strawberry",
       "location": "Oslo",
@@ -397,6 +367,36 @@
         "Cybersecurity Engineer"
       ],
       "first_seen": "2026-11-30"
+    },
+    {
+      "source": "FINN",
+      "title": "Lead Data Engineer, Real Estate (FINN Eiendom)",
+      "company": "Vend",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482178928",
+      "deadline": "2027-01-03",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-03"
+    },
+    {
+      "source": "FINN",
+      "title": "Lead Data Engineer, Recommerce",
+      "company": "Vend",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482179008",
+      "deadline": "2027-01-03",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-03"
     },
     {
       "source": "FINN",
@@ -504,6 +504,20 @@
       "first_seen": "2026-12-02"
     },
     {
+      "source": "NAV",
+      "title": "SANDS \\| AI-utvikler / Legal Engineer",
+      "company": "SANDS Advokatfirma AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b073bc59-8deb-42ef-9529-138b6805901f",
+      "deadline": "2027-01-08",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-03"
+    },
+    {
       "source": "FINN",
       "title": "AI Developer",
       "company": "Vard Group AS",
@@ -561,6 +575,20 @@
         "AI Engineer"
       ],
       "first_seen": "2026-11-30"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior Data Engineer - Stavanger",
+      "company": "Webstep",
+      "location": "Stavanger",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/c0f560c1-806b-4b42-8adf-8e7cff2f5855",
+      "deadline": "2027-01-15",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-02"
     },
     {
       "source": "NAV",
@@ -1690,20 +1718,6 @@
         "DevOps Engineer"
       ],
       "first_seen": "2026-11-30"
-    },
-    {
-      "source": "NAV",
-      "title": "Senior Data Engineer - Stavanger",
-      "company": "Webstep",
-      "location": "Stavanger",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/c0f560c1-806b-4b42-8adf-8e7cff2f5855",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer"
-      ],
-      "first_seen": "2026-12-02"
     }
   ]
 }
