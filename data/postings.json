@@ -1,39 +1,6 @@
 {
-  "generated_at": "2026-12-04T15:45:14.208002+00:00",
+  "generated_at": "2026-12-05T16:11:06.353063+00:00",
   "postings": [
-    {
-      "source": "FINN",
-      "title": "Lead Architect - Service & Cloud",
-      "company": "HMH",
-      "location": "Kristiansand S",
-      "url": "https://www.finn.no/job/ad/480893442",
-      "deadline": "2026-12-01",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer",
-        "Cybersecurity Engineer",
-        "DevOps Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-13"
-    },
-    {
-      "source": "NAV",
-      "title": "Are you the Lead Architect to strengthen HMH's technical direction and software architecture of our SeaBridge platform",
-      "company": "HMH",
-      "location": "Kristiansand S",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/cd95ed64-b784-4821-8da5-284288a14152",
-      "deadline": "2026-12-01",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer",
-        "Cybersecurity Engineer",
-        "DevOps Engineer"
-      ],
-      "first_seen": "2026-11-16"
-    },
     {
       "source": "NAV",
       "title": "AI Lead -- Shape the Future of AI at Sensio",
@@ -61,6 +28,20 @@
         "Terraform"
       ],
       "first_seen": "2026-11-11"
+    },
+    {
+      "source": "NAV",
+      "title": "Squarehead is looking for a Security Engineer to help harden and secure the embedded systems!",
+      "company": "Squarehead Technology",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/5237e649-663a-4de0-8eda-b688865349d5",
+      "deadline": "2026-12-06",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-11-23"
     },
     {
       "source": "NAV",
@@ -500,20 +481,6 @@
         "AI Engineer"
       ],
       "first_seen": "2026-12-02"
-    },
-    {
-      "source": "NAV",
-      "title": "Squarehead is looking for a Security Engineer to help harden and secure the embedded systems!",
-      "company": "Squarehead Technology",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/5237e649-663a-4de0-8eda-b688865349d5",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cybersecurity Engineer"
-      ],
-      "first_seen": "2026-11-23"
     },
     {
       "source": "NAV",
@@ -1691,6 +1658,36 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-12-04"
+    },
+    {
+      "source": "NAV",
+      "title": "AI Engineer",
+      "company": "Appfarm",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/8ee9a877-2e6d-4266-a503-7c646c2ea766",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "source": "NAV",
+      "title": "Lead Platform Architect",
+      "company": "Orange Business",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/da49f1ea-8415-42be-a517-e467767b7eb2",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-05"
     }
   ]
 }
