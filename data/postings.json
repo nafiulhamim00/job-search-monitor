@@ -1,20 +1,6 @@
 {
-  "generated_at": "2026-12-05T16:11:06.353063+00:00",
+  "generated_at": "2026-12-06T16:14:05.127398+00:00",
   "postings": [
-    {
-      "source": "NAV",
-      "title": "AI Lead -- Shape the Future of AI at Sensio",
-      "company": "Sensio AS",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/07313fa2-0e8c-463b-9be8-147979cf0384",
-      "deadline": "2026-12-02",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer"
-      ],
-      "first_seen": "2026-11-13"
-    },
     {
       "source": "NAV",
       "title": "Vil du være med og bygge fremtidens Hybrid Cloud-løsninger?",
@@ -45,17 +31,17 @@
     },
     {
       "source": "NAV",
-      "title": "Vil du skape forretningsmuligheter innenfor data, analytics, AI og engineering?",
-      "company": "NOVA",
-      "location": "Kristiansand S",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/7b6c4c75-a692-4b0f-b63e-0572cec74315",
-      "deadline": "2026-12-08",
+      "title": "Klar for en sommer med KI, Kubernetes eller cybersikkerhet? Jobb med teknologi som gjør en forskjell for Helse-Norge!",
+      "company": "Norsk helsenett",
+      "location": "Trondheim",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f2af3c5b-5f9b-4c82-8773-29ba1d95564b",
+      "deadline": "2026-12-06",
       "job_type": "Full-time",
       "english_ok": true,
       "matched_keywords": [
-        "AI Engineer"
+        "Kubernetes"
       ],
-      "first_seen": "2026-10-30"
+      "first_seen": "2026-12-06"
     },
     {
       "source": "NAV",
@@ -481,6 +467,20 @@
         "AI Engineer"
       ],
       "first_seen": "2026-12-02"
+    },
+    {
+      "source": "NAV",
+      "title": "Vil du skape forretningsmuligheter innenfor data, analytics, AI og engineering?",
+      "company": "NOVA",
+      "location": "Kristiansand S",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/7b6c4c75-a692-4b0f-b63e-0572cec74315",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-10-30"
     },
     {
       "source": "NAV",
