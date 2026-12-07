@@ -1,20 +1,6 @@
 {
-  "generated_at": "2026-12-06T16:14:05.127398+00:00",
+  "generated_at": "2026-12-07T20:36:47.262204+00:00",
   "postings": [
-    {
-      "source": "NAV",
-      "title": "Vil du være med og bygge fremtidens Hybrid Cloud-løsninger?",
-      "company": "Atea AS",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/d098507c-8f75-4a55-b928-88d55d2b1db0",
-      "deadline": "2026-12-03",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Terraform"
-      ],
-      "first_seen": "2026-11-11"
-    },
     {
       "source": "NAV",
       "title": "Squarehead is looking for a Security Engineer to help harden and secure the embedded systems!",
@@ -42,6 +28,20 @@
         "Kubernetes"
       ],
       "first_seen": "2026-12-06"
+    },
+    {
+      "source": "NAV",
+      "title": "Vil du skape forretningsmuligheter innenfor data, analytics, AI og engineering?",
+      "company": "NOVA",
+      "location": "Kristiansand S",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/7b6c4c75-a692-4b0f-b63e-0572cec74315",
+      "deadline": "2026-12-08",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-10-30"
     },
     {
       "source": "NAV",
@@ -248,6 +248,35 @@
     },
     {
       "source": "FINN",
+      "title": "PLM Data Engineer",
+      "company": "Laerdal Medical AS",
+      "location": "Stavanger",
+      "url": "https://www.finn.no/job/ad/482467826",
+      "deadline": "2026-12-31",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-07"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior LLM/AI Developer",
+      "company": "Kongsberg Norcontrol",
+      "location": "Horten",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/386d4530-20ca-417f-b324-3f2fecc8c95f",
+      "deadline": "2026-12-31",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-07"
+    },
+    {
+      "source": "FINN",
       "title": "Lead Data Engineer, Real Estate (FINN Eiendom)",
       "company": "Vend",
       "location": "Oslo",
@@ -275,6 +304,21 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-12-03"
+    },
+    {
+      "source": "NAV",
+      "title": "Lead Data Engineer, Recommerce",
+      "company": "Vend",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/4d635504-dd27-4643-9e50-ac5cff94650c",
+      "deadline": "2027-01-03",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-07"
     },
     {
       "source": "FINN",
@@ -397,6 +441,22 @@
     },
     {
       "source": "FINN",
+      "title": "AI Solutions Architect",
+      "company": "Aker Solutions",
+      "location": "Lysaker",
+      "url": "https://www.finn.no/job/ad/482478783",
+      "deadline": "2027-01-08",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-07"
+    },
+    {
+      "source": "FINN",
       "title": "AI Developer",
       "company": "Vard Group AS",
       "location": "Ålesund",
@@ -467,20 +527,6 @@
         "AI Engineer"
       ],
       "first_seen": "2026-12-02"
-    },
-    {
-      "source": "NAV",
-      "title": "Vil du skape forretningsmuligheter innenfor data, analytics, AI og engineering?",
-      "company": "NOVA",
-      "location": "Kristiansand S",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/7b6c4c75-a692-4b0f-b63e-0572cec74315",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer"
-      ],
-      "first_seen": "2026-10-30"
     },
     {
       "source": "NAV",
@@ -1685,9 +1731,41 @@
       "job_type": "Full-time",
       "english_ok": true,
       "matched_keywords": [
+        "DevOps Engineer",
         "Platform Engineer"
       ],
       "first_seen": "2026-12-05"
+    },
+    {
+      "source": "FINN",
+      "title": "Security Operations Engineer",
+      "company": "PEXIP AS",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482436860",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "Cybersecurity Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-07"
+    },
+    {
+      "source": "NAV",
+      "title": "Are you our new Security Operations Engineer?",
+      "company": "PEXIP AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/cd3a3d69-5d4b-4eb4-9ce8-c46b5eda5135",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-12-07"
     }
   ]
 }
