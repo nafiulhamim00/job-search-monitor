@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:36:47.262204+00:00",
+  "generated_at": "2026-12-08T19:23:51.760650+00:00",
   "postings": [
     {
       "source": "NAV",
@@ -58,23 +58,6 @@
       "first_seen": "2026-11-03"
     },
     {
-      "source": "NAV",
-      "title": "Senior Engineer -- Platform, DevOps and AI agents, Avonova Helse AS",
-      "company": "Avonova Solutions",
-      "location": "Larvik",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/460557e1-a784-4e59-9398-32a2a839dc32",
-      "deadline": "2026-12-10",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer",
-        "Cloud Engineer",
-        "DevOps Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-20"
-    },
-    {
       "source": "FINN",
       "title": "DevOps Engineer",
       "company": "Aker Solutions AS",
@@ -88,20 +71,6 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-11-24"
-    },
-    {
-      "source": "NAV",
-      "title": "Vi søker seniorutviklere og Data Engineers til sterke fagmiljøer i Bergen.",
-      "company": "de Lange Tech & Executive Search",
-      "location": "Bergen",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/c63855a3-1ec5-4af5-ba18-1a969e0ab6d5",
-      "deadline": "2026-12-10",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer"
-      ],
-      "first_seen": "2026-11-30"
     },
     {
       "source": "FINN",
@@ -321,6 +290,20 @@
       "first_seen": "2026-12-07"
     },
     {
+      "source": "NAV",
+      "title": "Lead Data Engineer, Real Estate (FINN Eiendom)",
+      "company": "Vend",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b72338aa-af09-44a0-8953-8b0f44d948ed",
+      "deadline": "2027-01-03",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer"
+      ],
+      "first_seen": "2026-12-08"
+    },
+    {
       "source": "FINN",
       "title": "Senior Data Scientist",
       "company": "Vend",
@@ -411,6 +394,20 @@
     },
     {
       "source": "NAV",
+      "title": "Help Shape Reliable AI Data Centre Operations",
+      "company": "Nordscale",
+      "location": "Bjerkvik",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/9f3b5c33-bb05-473f-8d55-da7437226acf",
+      "deadline": "2027-01-04",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-08"
+    },
+    {
+      "source": "NAV",
       "title": "Senior Data Engineer",
       "company": "Head Energy Consulting AS",
       "location": "Stavanger",
@@ -454,6 +451,38 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-12-07"
+    },
+    {
+      "source": "FINN",
+      "title": "Senior Technical Cloud and AI Engineer",
+      "company": "Statkraft",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482523999",
+      "deadline": "2027-01-08",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-08"
+    },
+    {
+      "source": "FINN",
+      "title": "Senior Technical Cloud and AI Engineer",
+      "company": "Statkraft AS",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482524989",
+      "deadline": "2027-01-08",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-08"
     },
     {
       "source": "FINN",
@@ -516,6 +545,21 @@
     },
     {
       "source": "NAV",
+      "title": "Principal Cloud Architect",
+      "company": "Cegal AS",
+      "location": "Sandnes",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/160c5945-59fa-44e0-8020-c05b4e513fc5",
+      "deadline": "2027-01-11",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "Terraform"
+      ],
+      "first_seen": "2026-12-08"
+    },
+    {
+      "source": "NAV",
       "title": "Senior Data Engineer - Stavanger",
       "company": "Webstep",
       "location": "Stavanger",
@@ -527,6 +571,37 @@
         "AI Engineer"
       ],
       "first_seen": "2026-12-02"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior Engineer -- Platform, DevOps and AI agents, Avonova Helse AS",
+      "company": "Avonova Solutions",
+      "location": "Larvik",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/460557e1-a784-4e59-9398-32a2a839dc32",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-11-20"
+    },
+    {
+      "source": "NAV",
+      "title": "Vi søker seniorutviklere og Data Engineers til sterke fagmiljøer i Bergen.",
+      "company": "de Lange Tech & Executive Search",
+      "location": "Bergen",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/c63855a3-1ec5-4af5-ba18-1a969e0ab6d5",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer"
+      ],
+      "first_seen": "2026-11-30"
     },
     {
       "source": "NAV",
@@ -1766,6 +1841,38 @@
         "Cybersecurity Engineer"
       ],
       "first_seen": "2026-12-07"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior Platform Engineer",
+      "company": "Fount AS",
+      "location": "Bergen",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/9a502242-b2ef-4a97-9774-87347bcaa814",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Kubernetes",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-08"
+    },
+    {
+      "source": "NAV",
+      "title": "Platform Engineer – Storage & Compute",
+      "company": "Sperton Global AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/fe3a587c-199d-49de-b366-77888e896d7e",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-08"
     }
   ]
 }
