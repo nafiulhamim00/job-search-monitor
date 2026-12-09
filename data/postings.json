@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:23:51.760650+00:00",
+  "generated_at": "2026-12-09T22:12:20.131030+00:00",
   "postings": [
     {
       "source": "NAV",
@@ -71,6 +71,37 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-11-24"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior Engineer -- Platform, DevOps and AI agents, Avonova Helse AS",
+      "company": "Avonova Solutions",
+      "location": "Larvik",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/460557e1-a784-4e59-9398-32a2a839dc32",
+      "deadline": "2026-12-10",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-11-20"
+    },
+    {
+      "source": "NAV",
+      "title": "Vi søker seniorutviklere og Data Engineers til sterke fagmiljøer i Bergen.",
+      "company": "de Lange Tech & Executive Search",
+      "location": "Bergen",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/c63855a3-1ec5-4af5-ba18-1a969e0ab6d5",
+      "deadline": "2026-12-10",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer"
+      ],
+      "first_seen": "2026-11-30"
     },
     {
       "source": "FINN",
@@ -243,6 +274,21 @@
         "AI Engineer"
       ],
       "first_seen": "2026-12-07"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior Platform Architect",
+      "company": "Kongsberg Norcontrol",
+      "location": "Horten",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/284dcbc3-d7c2-464f-a044-3cadeb220c10",
+      "deadline": "2026-12-31",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Kubernetes",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-09"
     },
     {
       "source": "FINN",
@@ -549,7 +595,7 @@
       "company": "Cegal AS",
       "location": "Sandnes",
       "url": "https://arbeidsplassen.nav.no/stillinger/stilling/160c5945-59fa-44e0-8020-c05b4e513fc5",
-      "deadline": "2027-01-11",
+      "deadline": "2027-01-15",
       "job_type": "Full-time",
       "english_ok": true,
       "matched_keywords": [
@@ -571,37 +617,6 @@
         "AI Engineer"
       ],
       "first_seen": "2026-12-02"
-    },
-    {
-      "source": "NAV",
-      "title": "Senior Engineer -- Platform, DevOps and AI agents, Avonova Helse AS",
-      "company": "Avonova Solutions",
-      "location": "Larvik",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/460557e1-a784-4e59-9398-32a2a839dc32",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer",
-        "Cloud Engineer",
-        "DevOps Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-20"
-    },
-    {
-      "source": "NAV",
-      "title": "Vi søker seniorutviklere og Data Engineers til sterke fagmiljøer i Bergen.",
-      "company": "de Lange Tech & Executive Search",
-      "location": "Bergen",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/c63855a3-1ec5-4af5-ba18-1a969e0ab6d5",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer"
-      ],
-      "first_seen": "2026-11-30"
     },
     {
       "source": "NAV",
@@ -1873,6 +1888,49 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-12-08"
+    },
+    {
+      "source": "FINN",
+      "title": "CTOs for AI-powered SaaS startups and scaleups",
+      "company": "On behalf of our clients",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482608833",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "source": "FINN",
+      "title": "Senior backendutvikler, AI-plattform",
+      "company": "Amedia Produkt & Teknologi",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482592840",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Kubernetes"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "source": "NAV",
+      "title": "Ta eierskap til AI-gatewayen som gir hele Amedia tilgang til språkmodeller! Amedia søker senior backendutvikler til AI-plattformen (Søk uten CV og søknadsbrev)",
+      "company": "Ansettr",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b07ec03a-c1ca-449b-abf8-9066554e33eb",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Kubernetes"
+      ],
+      "first_seen": "2026-12-09"
     }
   ]
 }
