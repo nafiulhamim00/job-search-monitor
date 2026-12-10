@@ -1,34 +1,6 @@
 {
-  "generated_at": "2026-12-09T22:12:20.131030+00:00",
+  "generated_at": "2026-12-10T23:49:43.065222+00:00",
   "postings": [
-    {
-      "source": "NAV",
-      "title": "Squarehead is looking for a Security Engineer to help harden and secure the embedded systems!",
-      "company": "Squarehead Technology",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/5237e649-663a-4de0-8eda-b688865349d5",
-      "deadline": "2026-12-06",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cybersecurity Engineer"
-      ],
-      "first_seen": "2026-11-23"
-    },
-    {
-      "source": "NAV",
-      "title": "Klar for en sommer med KI, Kubernetes eller cybersikkerhet? Jobb med teknologi som gjør en forskjell for Helse-Norge!",
-      "company": "Norsk helsenett",
-      "location": "Trondheim",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f2af3c5b-5f9b-4c82-8773-29ba1d95564b",
-      "deadline": "2026-12-06",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Kubernetes"
-      ],
-      "first_seen": "2026-12-06"
-    },
     {
       "source": "NAV",
       "title": "Vil du skape forretningsmuligheter innenfor data, analytics, AI og engineering?",
@@ -56,21 +28,6 @@
         "AI Engineer"
       ],
       "first_seen": "2026-11-03"
-    },
-    {
-      "source": "FINN",
-      "title": "DevOps Engineer",
-      "company": "Aker Solutions AS",
-      "location": "Tranby",
-      "url": "https://www.finn.no/job/ad/481652647",
-      "deadline": "2026-12-10",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "DevOps Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-24"
     },
     {
       "source": "NAV",
@@ -118,6 +75,20 @@
       "first_seen": "2026-11-18"
     },
     {
+      "source": "NAV",
+      "title": "Take a key role at the intersection of global IT, security and industry",
+      "company": "Øglænd System AS",
+      "location": "Klepp Stasjon",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/63229a5a-8b3b-482f-8163-d611a87c121c",
+      "deadline": "2026-12-11",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-11-20"
+    },
+    {
       "source": "FINN",
       "title": "IT Infrastructure Engineer",
       "company": "Øglænd System AS",
@@ -131,20 +102,6 @@
         "Cybersecurity Engineer"
       ],
       "first_seen": "2026-11-19"
-    },
-    {
-      "source": "NAV",
-      "title": "Take a key role at the intersection of global IT, security and industry",
-      "company": "Øglænd System AS",
-      "location": "Klepp Stasjon",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/63229a5a-8b3b-482f-8163-d611a87c121c",
-      "deadline": "2026-12-12",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cybersecurity Engineer"
-      ],
-      "first_seen": "2026-11-20"
     },
     {
       "source": "FINN",
@@ -233,6 +190,35 @@
     },
     {
       "source": "NAV",
+      "title": "Software Engineer – Cloud Core | MUNU, MUNU AS",
+      "company": "Oslo",
+      "location": "Stavanger",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/ed5bf808-528f-4c93-907f-85f979679535",
+      "deadline": "2026-12-30",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "Kubernetes"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "source": "NAV",
+      "title": "Software Engineer – In-store Infrastructure | MUNU, MUNU AS",
+      "company": "Oslo",
+      "location": "Stavanger",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f93a59e1-1e7a-4b75-93f8-9d4bf04e3228",
+      "deadline": "2026-12-30",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "source": "NAV",
       "title": "Director Of Tech Security",
       "company": "Headquarter Oslo - Strawberry",
       "location": "Oslo",
@@ -285,6 +271,7 @@
       "job_type": "Full-time",
       "english_ok": true,
       "matched_keywords": [
+        "DevOps Engineer",
         "Kubernetes",
         "Platform Engineer"
       ],
@@ -453,6 +440,21 @@
       "first_seen": "2026-12-08"
     },
     {
+      "source": "FINN",
+      "title": "DevOps Engineer",
+      "company": "Aker Solutions AS",
+      "location": "Tranby",
+      "url": "https://www.finn.no/job/ad/481652647",
+      "deadline": "2027-01-06",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "DevOps Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-11-24"
+    },
+    {
       "source": "NAV",
       "title": "Senior Data Engineer",
       "company": "Head Energy Consulting AS",
@@ -529,6 +531,20 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-12-08"
+    },
+    {
+      "source": "NAV",
+      "title": "Can you bridge strategy, architecture and AI innovation?",
+      "company": "Aker Solutions",
+      "location": "Lysaker",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/ce1b0b8b-1a69-4457-8ad2-26c0f40474e0",
+      "deadline": "2027-01-08",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-10"
     },
     {
       "source": "FINN",
@@ -1931,6 +1947,36 @@
         "Kubernetes"
       ],
       "first_seen": "2026-12-09"
+    },
+    {
+      "source": "FINN",
+      "title": "Software Engineer (Platform)",
+      "company": "Piano Software Norway",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482658675",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Kubernetes",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior Data Engineer/Data Platform Engineer",
+      "company": "Webstep",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/befce807-87f0-4d7c-a890-05f9d20db237",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-10"
     }
   ]
 }
