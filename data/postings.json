@@ -1,20 +1,6 @@
 {
-  "generated_at": "2026-12-10T23:49:43.065222+00:00",
+  "generated_at": "2026-12-12T00:17:18.640165+00:00",
   "postings": [
-    {
-      "source": "NAV",
-      "title": "Vil du skape forretningsmuligheter innenfor data, analytics, AI og engineering?",
-      "company": "NOVA",
-      "location": "Kristiansand S",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/7b6c4c75-a692-4b0f-b63e-0572cec74315",
-      "deadline": "2026-12-08",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer"
-      ],
-      "first_seen": "2026-10-30"
-    },
     {
       "source": "NAV",
       "title": "Help leading energy companies drill smarter with AI",
@@ -80,7 +66,7 @@
       "company": "Øglænd System AS",
       "location": "Klepp Stasjon",
       "url": "https://arbeidsplassen.nav.no/stillinger/stilling/63229a5a-8b3b-482f-8163-d611a87c121c",
-      "deadline": "2026-12-11",
+      "deadline": "2026-12-12",
       "job_type": "Full-time",
       "english_ok": true,
       "matched_keywords": [
@@ -191,15 +177,17 @@
     {
       "source": "NAV",
       "title": "Software Engineer – Cloud Core | MUNU, MUNU AS",
-      "company": "Oslo",
-      "location": "Stavanger",
+      "company": "Stavanger",
+      "location": "Oslo",
       "url": "https://arbeidsplassen.nav.no/stillinger/stilling/ed5bf808-528f-4c93-907f-85f979679535",
       "deadline": "2026-12-30",
       "job_type": "Full-time",
       "english_ok": true,
       "matched_keywords": [
+        "AI Engineer",
         "Cloud Engineer",
-        "Kubernetes"
+        "Kubernetes",
+        "Platform Engineer"
       ],
       "first_seen": "2026-12-10"
     },
@@ -440,21 +428,6 @@
       "first_seen": "2026-12-08"
     },
     {
-      "source": "FINN",
-      "title": "DevOps Engineer",
-      "company": "Aker Solutions AS",
-      "location": "Tranby",
-      "url": "https://www.finn.no/job/ad/481652647",
-      "deadline": "2027-01-06",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "DevOps Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-24"
-    },
-    {
       "source": "NAV",
       "title": "Senior Data Engineer",
       "company": "Head Energy Consulting AS",
@@ -547,6 +520,36 @@
       "first_seen": "2026-12-10"
     },
     {
+      "source": "NAV",
+      "title": "Shape Statkraft’s Cloud and AI Future",
+      "company": "Statkraft AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/501ee844-317a-4e65-bc9a-e94722d83140",
+      "deadline": "2027-01-08",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "source": "NAV",
+      "title": "AI Technical Lead",
+      "company": "Collicare Holding avd Vestby",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/29452e08-acb4-4ecc-9b18-4590bfd4d40a",
+      "deadline": "2027-01-10",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
       "source": "FINN",
       "title": "AI Developer",
       "company": "Vard Group AS",
@@ -633,6 +636,54 @@
         "AI Engineer"
       ],
       "first_seen": "2026-12-02"
+    },
+    {
+      "source": "FINN",
+      "title": "Cybersecurity Engineers",
+      "company": "EY",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482720069",
+      "deadline": "2027-01-15",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Cybersecurity Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "source": "NAV",
+      "title": "Lead Platform Engineer",
+      "company": "ProTag AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/2b2ac9a3-c5c7-41ee-995d-4faa6d871ed7",
+      "deadline": "2027-02-08",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "source": "FINN",
+      "title": "DevOps Engineer",
+      "company": "Aker Solutions AS",
+      "location": "Tranby",
+      "url": "https://www.finn.no/job/ad/481652647",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "DevOps Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-11-24"
     },
     {
       "source": "NAV",
@@ -1977,6 +2028,40 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-12-10"
+    },
+    {
+      "source": "NAV",
+      "title": "Cloud Infrastructure Engineer (2 stillinger i Oslo eller Sandefjord)",
+      "company": "Noria Group AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/86fff6de-0ec8-4f46-8879-1526ec67fd01",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "source": "NAV",
+      "title": "Data Platform Engineer - Data Infrastructure",
+      "company": "Schibsted",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/8690d87f-34e8-446f-b79e-4abc464f2b0d",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Kubernetes",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-12"
     }
   ]
 }
