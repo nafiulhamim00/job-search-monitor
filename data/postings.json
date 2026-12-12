@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:17:18.640165+00:00",
+  "generated_at": "2026-12-12T22:58:47.959463+00:00",
   "postings": [
     {
       "source": "NAV",
@@ -2060,6 +2060,24 @@
         "DevOps Engineer",
         "Kubernetes",
         "Platform Engineer"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "source": "NAV",
+      "title": "WAGO Building Technologies AS – Senior Cloud Platform Engineer",
+      "company": "Search People",
+      "location": "Norge",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/70967c8d-9e39-4310-bd10-a7cdf49f6397",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Kubernetes",
+        "Platform Engineer",
+        "Terraform"
       ],
       "first_seen": "2026-12-12"
     }
