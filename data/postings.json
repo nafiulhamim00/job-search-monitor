@@ -1,65 +1,6 @@
 {
-  "generated_at": "2026-12-13T22:42:13.484540+00:00",
+  "generated_at": "2026-12-15T03:19:47.387933+00:00",
   "postings": [
-    {
-      "source": "NAV",
-      "title": "Help leading energy companies drill smarter with AI",
-      "company": "EXEBENUS",
-      "location": "Stavanger",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/dea3df5b-657d-4077-9c53-e90956d838d0",
-      "deadline": "2026-12-10",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer"
-      ],
-      "first_seen": "2026-11-03"
-    },
-    {
-      "source": "NAV",
-      "title": "Senior Engineer -- Platform, DevOps and AI agents, Avonova Helse AS",
-      "company": "Avonova Solutions",
-      "location": "Larvik",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/460557e1-a784-4e59-9398-32a2a839dc32",
-      "deadline": "2026-12-10",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer",
-        "Cloud Engineer",
-        "DevOps Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-11-20"
-    },
-    {
-      "source": "NAV",
-      "title": "Vi søker seniorutviklere og Data Engineers til sterke fagmiljøer i Bergen.",
-      "company": "de Lange Tech & Executive Search",
-      "location": "Bergen",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/c63855a3-1ec5-4af5-ba18-1a969e0ab6d5",
-      "deadline": "2026-12-10",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer"
-      ],
-      "first_seen": "2026-11-30"
-    },
-    {
-      "source": "FINN",
-      "title": "Energy Security Researcher - Cascading effects",
-      "company": "DNV",
-      "location": "Oslo",
-      "url": "https://www.finn.no/job/ad/481254738",
-      "deadline": "2026-12-11",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer"
-      ],
-      "first_seen": "2026-11-18"
-    },
     {
       "source": "NAV",
       "title": "Take a key role at the intersection of global IT, security and industry",
@@ -444,6 +385,22 @@
       "first_seen": "2026-12-02"
     },
     {
+      "source": "FINN",
+      "title": "Senior Data Scientist",
+      "company": "NEC ONCOIMMUNITY AS",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482879152",
+      "deadline": "2027-01-06",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
       "source": "NAV",
       "title": "SANDS \\| AI-utvikler / Legal Engineer",
       "company": "SANDS Advokatfirma AS",
@@ -651,6 +608,53 @@
         "Cloud Engineer",
         "Cybersecurity Engineer",
         "Platform Engineer"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "source": "NAV",
+      "title": "Cybersecurity Engineers \\| Join EY's Nordic Cyber Team",
+      "company": "EY",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/116196d5-fc7a-4eb5-95b2-55ea7cd9a118",
+      "deadline": "2027-01-15",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "source": "NAV",
+      "title": "Cloud Artificial Intelligence Architect",
+      "company": "Joint Warfare Centre",
+      "location": "Stavanger",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/8b514517-308a-45e0-a88d-3e77c1475c2e",
+      "deadline": "2027-01-17",
+      "job_type": "Temporary",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "source": "NAV",
+      "title": "WAGO Building Technologies AS – Senior Cloud Platform Engineer",
+      "company": "Search People",
+      "location": "Drammen",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/70967c8d-9e39-4310-bd10-a7cdf49f6397",
+      "deadline": "2027-01-26",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Kubernetes",
+        "Platform Engineer",
+        "Terraform"
       ],
       "first_seen": "2026-12-12"
     },
@@ -2033,7 +2037,7 @@
       "source": "NAV",
       "title": "Cloud Infrastructure Engineer (2 stillinger i Oslo eller Sandefjord)",
       "company": "Noria Group AS",
-      "location": "Oslo",
+      "location": "Bergen",
       "url": "https://arbeidsplassen.nav.no/stillinger/stilling/86fff6de-0ec8-4f46-8879-1526ec67fd01",
       "deadline": null,
       "job_type": "Full-time",
@@ -2064,22 +2068,52 @@
       "first_seen": "2026-12-12"
     },
     {
+      "source": "FINN",
+      "title": "Senior Platform Engineer",
+      "company": "Ferdia AS",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482871032",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Kubernetes",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
       "source": "NAV",
-      "title": "WAGO Building Technologies AS – Senior Cloud Platform Engineer",
-      "company": "Search People",
-      "location": "Norge",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/70967c8d-9e39-4310-bd10-a7cdf49f6397",
+      "title": "Vil du ta eierskap til AI-gatewayen som utviklerteamene i Amedia bygger på?",
+      "company": "Amedia Produkt & Teknologi",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/821b0a22-b42a-48f7-a76d-ad3749bc7f5f",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "DevOps Engineer",
+        "Kubernetes"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "source": "NAV",
+      "title": "Ready to take your cybersecurity career to the next level?",
+      "company": "EY",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/90cc4749-04aa-4f4b-822e-5dc7cd27b320",
       "deadline": null,
       "job_type": "Full-time",
       "english_ok": true,
       "matched_keywords": [
         "Cloud Engineer",
-        "DevOps Engineer",
-        "Kubernetes",
-        "Platform Engineer",
-        "Terraform"
+        "Cybersecurity Engineer"
       ],
-      "first_seen": "2026-12-12"
+      "first_seen": "2026-12-15"
     }
   ]
 }
