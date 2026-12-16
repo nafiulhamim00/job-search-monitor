@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:52:31.118613+00:00",
+  "generated_at": "2026-12-16T17:51:21.130305+00:00",
   "postings": [
     {
       "source": "FINN",
@@ -493,6 +493,38 @@
     },
     {
       "source": "FINN",
+      "title": "Platform & AI Engineer",
+      "company": "Vipps MobilePay",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482971197",
+      "deadline": "2027-01-10",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Kubernetes",
+        "Platform Engineer",
+        "Terraform"
+      ],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "source": "FINN",
+      "title": "AI-utvikler",
+      "company": "Tratec Norcon As",
+      "location": "Vennesla",
+      "url": "https://www.finn.no/job/ad/482917560",
+      "deadline": "2027-01-10",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "source": "FINN",
       "title": "AI Developer",
       "company": "Vard Group AS",
       "location": "Ålesund",
@@ -627,6 +659,20 @@
     },
     {
       "source": "NAV",
+      "title": "Fullstack & DevOps i Norad",
+      "company": "Norad",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/edda9f24-50cd-4de9-bcb2-6e5fa9ad59e1",
+      "deadline": "2027-01-17",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "DevOps Engineer"
+      ],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "source": "NAV",
       "title": "Vil du være med å utvikle sentrale AI-løsninger som gjør en reell forskjell for 2 millioner kunder?",
       "company": "Gjensidige",
       "location": "Oslo",
@@ -718,6 +764,20 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-12-12"
+    },
+    {
+      "source": "NAV",
+      "title": "Principal Cyber Security Engineer",
+      "company": "Six Robotics",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/e002837a-3d6d-48c6-a5e4-545ea702bb08",
+      "deadline": "2027-06-15",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer"
+      ],
+      "first_seen": "2026-12-16"
     },
     {
       "source": "FINN",
@@ -2159,20 +2219,6 @@
         "Cybersecurity Engineer"
       ],
       "first_seen": "2026-12-15"
-    },
-    {
-      "source": "NAV",
-      "title": "Principal Cyber Security Engineer",
-      "company": "Six Robotics",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/e002837a-3d6d-48c6-a5e4-545ea702bb08",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer"
-      ],
-      "first_seen": "2026-12-16"
     },
     {
       "source": "NAV",
