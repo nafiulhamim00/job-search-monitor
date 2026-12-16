@@ -1,35 +1,6 @@
 {
-  "generated_at": "2026-12-15T03:19:47.387933+00:00",
+  "generated_at": "2026-12-16T02:52:31.118613+00:00",
   "postings": [
-    {
-      "source": "NAV",
-      "title": "Take a key role at the intersection of global IT, security and industry",
-      "company": "Øglænd System AS",
-      "location": "Klepp Stasjon",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/63229a5a-8b3b-482f-8163-d611a87c121c",
-      "deadline": "2026-12-12",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cybersecurity Engineer"
-      ],
-      "first_seen": "2026-11-20"
-    },
-    {
-      "source": "FINN",
-      "title": "IT Infrastructure Engineer",
-      "company": "Øglænd System AS",
-      "location": "Klepp stasjon",
-      "url": "https://www.finn.no/job/ad/481319744",
-      "deadline": "2026-12-12",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer",
-        "Cybersecurity Engineer"
-      ],
-      "first_seen": "2026-11-19"
-    },
     {
       "source": "FINN",
       "title": "Machine Learning Engieer",
@@ -507,6 +478,20 @@
       "first_seen": "2026-12-12"
     },
     {
+      "source": "NAV",
+      "title": "Shape the future of our global IT infrastructure",
+      "company": "Kongsberg Maritime",
+      "location": "Kongsberg",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/2b09c18f-bb99-4453-9e10-b458c5d9f788",
+      "deadline": "2027-01-10",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-12-16"
+    },
+    {
       "source": "FINN",
       "title": "AI Developer",
       "company": "Vard Group AS",
@@ -642,6 +627,51 @@
     },
     {
       "source": "NAV",
+      "title": "Vil du være med å utvikle sentrale AI-løsninger som gjør en reell forskjell for 2 millioner kunder?",
+      "company": "Gjensidige",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/95d8f44f-68fb-4ded-a5c0-22b420bfd595",
+      "deadline": "2027-01-21",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior Cyber Security Engineer",
+      "company": "Head Energy Consulting AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/70fea2df-fa4a-4313-b8a0-255363737fb1",
+      "deadline": "2027-01-21",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "source": "FINN",
+      "title": "Senior Data Engineer",
+      "company": "Capgemini Norge AS",
+      "location": "Bergen",
+      "url": "https://www.finn.no/job/ad/482924799",
+      "deadline": "2027-01-22",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "DevOps Engineer"
+      ],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "source": "NAV",
       "title": "WAGO Building Technologies AS – Senior Cloud Platform Engineer",
       "company": "Search People",
       "location": "Drammen",
@@ -657,6 +687,21 @@
         "Terraform"
       ],
       "first_seen": "2026-12-12"
+    },
+    {
+      "source": "FINN",
+      "title": "AI Project Manager",
+      "company": "DELL AS",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/482918725",
+      "deadline": "2027-01-31",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-16"
     },
     {
       "source": "NAV",
@@ -2114,6 +2159,49 @@
         "Cybersecurity Engineer"
       ],
       "first_seen": "2026-12-15"
+    },
+    {
+      "source": "NAV",
+      "title": "Principal Cyber Security Engineer",
+      "company": "Six Robotics",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/e002837a-3d6d-48c6-a5e4-545ea702bb08",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer"
+      ],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "source": "NAV",
+      "title": "Data Engineer: Shape the data platform powering smarter, faster insurance",
+      "company": "Protector Forsikring Norge",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/30aaa9a8-dd0f-4760-89c2-4e101c76fd67",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "source": "NAV",
+      "title": "Cybersecurity Operations Analyst",
+      "company": "Head Energy Consulting AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/161b33d6-2513-46e9-a596-069c10f5f282",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-12-16"
     }
   ]
 }
