@@ -1,21 +1,6 @@
 {
-  "generated_at": "2026-12-16T17:51:21.130305+00:00",
+  "generated_at": "2026-12-17T14:02:51.103475+00:00",
   "postings": [
-    {
-      "source": "FINN",
-      "title": "Machine Learning Engieer",
-      "company": "Kilter",
-      "location": "Langhus",
-      "url": "https://www.finn.no/job/ad/480189146",
-      "deadline": "2026-12-13",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer",
-        "Cloud Engineer"
-      ],
-      "first_seen": "2026-11-03"
-    },
     {
       "source": "NAV",
       "title": "PhD Research Fellow Systems Engineering–Early systems integration in AI-enabled systems-of-systems",
@@ -581,6 +566,20 @@
         "AI Engineer"
       ],
       "first_seen": "2026-11-30"
+    },
+    {
+      "source": "NAV",
+      "title": "Maintenance Operations Engineer - Mechanical",
+      "company": "Head Energy Consulting AS",
+      "location": "Stavanger",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/9738a8f1-1641-47a2-ad17-78f1228c7a70",
+      "deadline": "2027-01-13",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-12-17"
     },
     {
       "source": "NAV",
@@ -2248,6 +2247,23 @@
         "Cybersecurity Engineer"
       ],
       "first_seen": "2026-12-16"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior Platform Engineer",
+      "company": "Ferdia AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/d82a9d29-1a38-4a00-a383-1d24e45c6d83",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Kubernetes",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-17"
     }
   ]
 }
