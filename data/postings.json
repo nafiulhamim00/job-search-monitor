@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:02:51.103475+00:00",
+  "generated_at": "2026-12-18T13:43:16.201822+00:00",
   "postings": [
     {
       "source": "NAV",
@@ -357,6 +357,20 @@
       "first_seen": "2026-12-15"
     },
     {
+      "source": "FINN",
+      "title": "Data Engineer",
+      "company": "NSM (Nasjonal sikkerhetsmyndighet)",
+      "location": "Fornebu",
+      "url": "https://www.finn.no/job/ad/483026204",
+      "deadline": "2027-01-06",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
       "source": "NAV",
       "title": "SANDS \\| AI-utvikler / Legal Engineer",
       "company": "SANDS Advokatfirma AS",
@@ -510,6 +524,40 @@
     },
     {
       "source": "FINN",
+      "title": "Shape the future of digital platforms: Join Veracity as a Product Designer / Design Engineer!",
+      "company": "DNV",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/483068789",
+      "deadline": "2027-01-10",
+      "job_type": "Temporary",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "DevOps Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "source": "NAV",
+      "title": "Platform \\& AI Engineer",
+      "company": "Vipps MobilePay",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/1184c90d-53e7-4ae0-9087-0e586d6c5796",
+      "deadline": "2027-01-10",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Kubernetes",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "source": "FINN",
       "title": "AI Developer",
       "company": "Vard Group AS",
       "location": "Ålesund",
@@ -566,6 +614,39 @@
         "AI Engineer"
       ],
       "first_seen": "2026-11-30"
+    },
+    {
+      "source": "FINN",
+      "title": "AI Platform & Infrastructure Engineer",
+      "company": "Aker Solutions AS",
+      "location": "Lysaker",
+      "url": "https://www.finn.no/job/ad/483061990",
+      "deadline": "2027-01-11",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Platform Engineer",
+        "Terraform"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "source": "FINN",
+      "title": "AI Security Specialist",
+      "company": "Aker Solutions AS",
+      "location": "Lysaker",
+      "url": "https://www.finn.no/job/ad/483057031",
+      "deadline": "2027-01-11",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-18"
     },
     {
       "source": "NAV",
@@ -643,6 +724,20 @@
       "first_seen": "2026-12-15"
     },
     {
+      "source": "FINN",
+      "title": "Research Engineer - AI Engineering team",
+      "company": "DNV",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/483033223",
+      "deadline": "2027-01-15",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
       "source": "NAV",
       "title": "Cloud Artificial Intelligence Architect",
       "company": "Joint Warfare Centre",
@@ -714,6 +809,21 @@
         "DevOps Engineer"
       ],
       "first_seen": "2026-12-16"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior Data Engineer",
+      "company": "Capgemini Norge AS",
+      "location": "Bergen",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/ff5c2c84-e7e5-426a-9cdb-75add19685ba",
+      "deadline": "2027-01-22",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "DevOps Engineer"
+      ],
+      "first_seen": "2026-12-18"
     },
     {
       "source": "NAV",
@@ -2264,6 +2374,53 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-12-17"
+    },
+    {
+      "source": "FINN",
+      "title": "Data Engineer – bygg dataflyten agentene er avhengige av",
+      "company": "ECIT F&A Tech AS",
+      "location": "Fornebu",
+      "url": "https://www.finn.no/job/ad/483055024",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Terraform"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "source": "FINN",
+      "title": "Senior Software Engineer - Cloud Services",
+      "company": "NOV",
+      "location": "Molde",
+      "url": "https://www.finn.no/job/ad/483034557",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "source": "FINN",
+      "title": "Senior DevOps-ingeniør",
+      "company": "BOUVET NORGE AS",
+      "location": "Stavanger",
+      "url": "https://www.finn.no/job/ad/483060937",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Kubernetes"
+      ],
+      "first_seen": "2026-12-18"
     }
   ]
 }
