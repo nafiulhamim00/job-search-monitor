@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:07:08.443298+00:00",
+  "generated_at": "2026-12-21T16:43:58.024486+00:00",
   "postings": [
     {
       "source": "NAV",
@@ -367,7 +367,8 @@
       "english_ok": true,
       "matched_keywords": [
         "AI Engineer",
-        "Cloud Engineer"
+        "Cloud Engineer",
+        "Platform Engineer"
       ],
       "first_seen": "2026-12-19"
     },
@@ -2467,6 +2468,58 @@
         "Kubernetes"
       ],
       "first_seen": "2026-12-18"
+    },
+    {
+      "source": "FINN",
+      "title": "AI Engineer - Tieto Banktech (m/f/d)",
+      "company": "TIETO NORWAY AS",
+      "location": "Trondheim",
+      "url": "https://www.finn.no/job/ad/483209384",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "DevOps Engineer",
+        "Kubernetes",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "source": "FINN",
+      "title": "Zaptec is looking for an Senior AI Engineer!",
+      "company": "Zaptec",
+      "location": "Sandnes",
+      "url": "https://www.finn.no/job/ad/483196364",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cybersecurity Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "source": "FINN",
+      "title": "Site Reliability Engineer, Financial Crime Prevention - Tieto Banktech (m/f/d)",
+      "company": "TIETO NORWAY AS",
+      "location": "Fyllingsdalen",
+      "url": "https://www.finn.no/job/ad/483211059",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Kubernetes",
+        "Platform Engineer",
+        "Terraform"
+      ],
+      "first_seen": "2026-12-21"
     }
   ]
 }
