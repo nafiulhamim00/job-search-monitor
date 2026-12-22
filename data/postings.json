@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:43:58.024486+00:00",
+  "generated_at": "2026-12-22T14:52:22.647121+00:00",
   "postings": [
     {
       "source": "NAV",
@@ -390,6 +390,20 @@
     },
     {
       "source": "NAV",
+      "title": "Join us in shaping DNB's AI transformation!",
+      "company": "DNB Bank ASA",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/bf678ce0-e65a-4f5a-97fd-281fb562793b",
+      "deadline": "2027-01-06",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-22"
+    },
+    {
+      "source": "NAV",
       "title": "SANDS \\| AI-utvikler / Legal Engineer",
       "company": "SANDS Advokatfirma AS",
       "location": "Oslo",
@@ -576,6 +590,21 @@
     },
     {
       "source": "FINN",
+      "title": "Data Engineers og Senior Data Engineers",
+      "company": "Storebrand",
+      "location": "Lysaker",
+      "url": "https://www.finn.no/job/ad/483232344",
+      "deadline": "2027-01-10",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Terraform"
+      ],
+      "first_seen": "2026-12-22"
+    },
+    {
+      "source": "FINN",
       "title": "AI Developer",
       "company": "Vard Group AS",
       "location": "Ålesund",
@@ -682,6 +711,20 @@
     },
     {
       "source": "NAV",
+      "title": "Er Azure Portal ditt andre hjem?",
+      "company": "Forsvarets forskningsinstitutt",
+      "location": "Kjeller",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/0be74f6b-9b81-4769-bee0-0eae6881640b",
+      "deadline": "2027-01-13",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Terraform"
+      ],
+      "first_seen": "2026-12-22"
+    },
+    {
+      "source": "NAV",
       "title": "Principal Cloud Architect",
       "company": "Cegal AS",
       "location": "Sandnes",
@@ -751,9 +794,24 @@
       "job_type": "Full-time",
       "english_ok": true,
       "matched_keywords": [
-        "AI Engineer"
+        "AI Engineer",
+        "Platform Engineer"
       ],
       "first_seen": "2026-12-18"
+    },
+    {
+      "source": "NAV",
+      "title": "Research Engineer -- AI Engineering team",
+      "company": "DNV",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/10d8b56a-ef98-48a9-b375-47929f0f1d80",
+      "deadline": "2027-01-15",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-22"
     },
     {
       "source": "NAV",
@@ -811,6 +869,68 @@
         "DevOps Engineer"
       ],
       "first_seen": "2026-12-20"
+    },
+    {
+      "source": "FINN",
+      "title": "Platform Engineer",
+      "company": "Posten Bring AS",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/483236822",
+      "deadline": "2027-01-17",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Kubernetes",
+        "Platform Engineer",
+        "Terraform"
+      ],
+      "first_seen": "2026-12-22"
+    },
+    {
+      "source": "FINN",
+      "title": "Platform Engineer (Azure)",
+      "company": "Montel AS",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/483241080",
+      "deadline": "2027-01-17",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "Kubernetes",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-22"
+    },
+    {
+      "source": "NAV",
+      "title": "AI Developer - AI \\& Digital Technology",
+      "company": "Apply",
+      "location": "Stavanger",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/806d1df8-b2e8-4a8e-afb1-52066ba3f2bd",
+      "deadline": "2027-01-17",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-22"
+    },
+    {
+      "source": "NAV",
+      "title": "Systemadministrator cyberoperasjoner",
+      "company": "Etterretningstjenesten",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/92ddab0a-9f5c-4649-8924-6c370bc8a783",
+      "deadline": "2027-01-17",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Kubernetes"
+      ],
+      "first_seen": "2026-12-22"
     },
     {
       "source": "NAV",
@@ -2520,6 +2640,20 @@
         "Terraform"
       ],
       "first_seen": "2026-12-21"
+    },
+    {
+      "source": "NAV",
+      "title": "Develop the technology behind the next generation of supercomputers and AI infrastructure",
+      "company": "Numascale As",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/dc602818-fb6a-4866-83bc-2c61c33f49be",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-22"
     }
   ]
 }
