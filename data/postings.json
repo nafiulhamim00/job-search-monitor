@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:52:22.647121+00:00",
+  "generated_at": "2026-12-23T14:43:40.257631+00:00",
   "postings": [
     {
       "source": "NAV",
@@ -495,6 +495,20 @@
     },
     {
       "source": "NAV",
+      "title": "Vil du være med og forme fremtidens AI-løsninger og automatiseringer i Posten Bring?",
+      "company": "Posten Bring AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/127e481e-2b01-4531-96af-25e3f5546594",
+      "deadline": "2027-01-08",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-23"
+    },
+    {
+      "source": "NAV",
       "title": "AI Technical Lead",
       "company": "Collicare Holding avd Vestby",
       "location": "Oslo",
@@ -694,6 +708,21 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-12-18"
+    },
+    {
+      "source": "NAV",
+      "title": "Build the AI platforms behind tomorrow's energy projects",
+      "company": "Aker Solutions AS",
+      "location": "Lysaker",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/a9a5b0a4-c989-4adf-b7f8-007b948d0338",
+      "deadline": "2027-01-11",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Platform Engineer",
+        "Terraform"
+      ],
+      "first_seen": "2026-12-23"
     },
     {
       "source": "NAV",
@@ -931,6 +960,67 @@
         "Kubernetes"
       ],
       "first_seen": "2026-12-22"
+    },
+    {
+      "source": "FINN",
+      "title": "AI & Data Engineer i EY Consulting",
+      "company": "EY",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/483257675",
+      "deadline": "2027-01-18",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-23"
+    },
+    {
+      "source": "FINN",
+      "title": "Manager | AI&Data",
+      "company": "EY",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/483257352",
+      "deadline": "2027-01-18",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-23"
+    },
+    {
+      "source": "NAV",
+      "title": "Build Resilience Against Cyber Threats, DNV",
+      "company": "Oslo",
+      "location": "Høvik",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/99e75b0d-3338-446e-b3f8-a132a75984ad",
+      "deadline": "2027-01-18",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-12-23"
+    },
+    {
+      "source": "NAV",
+      "title": "Build Resilience Against Cyber Threats, DNV",
+      "company": "Oslo",
+      "location": "Høvik",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/0fe50123-e33e-43cf-a3e2-ce69090e9b47",
+      "deadline": "2027-01-18",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-12-23"
     },
     {
       "source": "NAV",
