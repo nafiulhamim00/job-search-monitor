@@ -1,34 +1,6 @@
 {
-  "generated_at": "2026-12-26T14:01:13.678943+00:00",
+  "generated_at": "2026-12-27T14:18:47.520831+00:00",
   "postings": [
-    {
-      "source": "NAV",
-      "title": "Data Engineer",
-      "company": "StormGeo",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/c853bda5-e501-42ab-af18-7f010791e8bf",
-      "deadline": "2026-12-23",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-10-23"
-    },
-    {
-      "source": "FINN",
-      "title": "Data Engineer",
-      "company": "StormGeo",
-      "location": "Oslo",
-      "url": "https://www.finn.no/job/ad/479292347",
-      "deadline": "2026-12-23",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-10-22"
-    },
     {
       "source": "NAV",
       "title": "Master Data Engineer",
@@ -2774,6 +2746,34 @@
         "AI Engineer"
       ],
       "first_seen": "2026-12-22"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior AI Engineer",
+      "company": "Arktaria Oslo As",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/76228d90-03ac-4fae-96a9-06a22cf24423",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-27"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior Data Engineer",
+      "company": "Arktaria Oslo As",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/6a246c8c-5c08-4d7c-92e3-a0debb74b5fc",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-27"
     }
   ]
 }
