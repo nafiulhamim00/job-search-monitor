@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:18:47.520831+00:00",
+  "generated_at": "2026-12-28T17:35:38.174177+00:00",
   "postings": [
     {
       "source": "NAV",
@@ -832,6 +832,20 @@
     },
     {
       "source": "NAV",
+      "title": "Boliden Odda søker Cyber Security Specialist",
+      "company": "BOLIDEN ODDA AS",
+      "location": "Odda",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b18ac65c-bc02-4e95-b5c8-b6be3da4cbea",
+      "deadline": "2027-01-15",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-12-28"
+    },
+    {
+      "source": "NAV",
       "title": "Cloud Artificial Intelligence Architect",
       "company": "Joint Warfare Centre",
       "location": "Stavanger",
@@ -964,6 +978,21 @@
       "first_seen": "2026-12-24"
     },
     {
+      "source": "NAV",
+      "title": "Join Montel as a Platform Engineer (Azure) in Oslo",
+      "company": "Montel AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/11ef57d8-218b-47c8-bec0-163ea955aa62",
+      "deadline": "2027-01-17",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-28"
+    },
+    {
       "source": "FINN",
       "title": "AI & Data Engineer i EY Consulting",
       "company": "EY",
@@ -1083,6 +1112,24 @@
         "DevOps Engineer"
       ],
       "first_seen": "2026-12-18"
+    },
+    {
+      "source": "FINN",
+      "title": "Senior Platform Engineer",
+      "company": "Visma Enterprise AS",
+      "location": "Oslo",
+      "url": "https://www.finn.no/job/ad/483083882",
+      "deadline": "2027-01-24",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Cloud Engineer",
+        "DevOps Engineer",
+        "Kubernetes",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-28"
     },
     {
       "source": "NAV",
@@ -2774,6 +2821,50 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-12-27"
+    },
+    {
+      "source": "NAV",
+      "title": "We’re looking for an AI Engineer to join Tieto Banktech!, TIETO NORWAY AS",
+      "company": "Trondheim",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/601890c9-d5a9-43e3-95d0-6726e284c6dc",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer",
+        "Kubernetes"
+      ],
+      "first_seen": "2026-12-28"
+    },
+    {
+      "source": "NAV",
+      "title": "We’re looking for a Site Reliability Engineer to join Tieto Banktech!",
+      "company": "TIETO NORWAY AS",
+      "location": "Fyllingsdalen",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/301c5963-b7ff-43db-bd34-a88a4ccefc78",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "DevOps Engineer"
+      ],
+      "first_seen": "2026-12-28"
+    },
+    {
+      "source": "NAV",
+      "title": "Build AI That Powers Everyday Work",
+      "company": "Zaptec",
+      "location": "Sandnes",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/a8c81073-08b9-47a2-9795-471e0e5f92c5",
+      "deadline": null,
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-12-28"
     }
   ]
 }
