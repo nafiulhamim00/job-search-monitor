@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:41:49.764777+00:00",
+  "generated_at": "2026-12-30T14:57:37.120919+00:00",
   "postings": [
     {
       "source": "NAV",
@@ -60,6 +60,51 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-12-07"
+    },
+    {
+      "source": "NAV",
+      "title": "Director Of Tech Security",
+      "company": "Headquarter Oslo - Strawberry",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/dbc66d9a-1e79-4d81-981a-0fd13bc513c6",
+      "deadline": "2026-12-31",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "Cybersecurity Engineer"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior LLM/AI Developer",
+      "company": "Kongsberg Norcontrol",
+      "location": "Horten",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/386d4530-20ca-417f-b324-3f2fecc8c95f",
+      "deadline": "2026-12-31",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "AI Engineer"
+      ],
+      "first_seen": "2026-12-07"
+    },
+    {
+      "source": "NAV",
+      "title": "Senior Platform Architect",
+      "company": "Kongsberg Norcontrol",
+      "location": "Horten",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/284dcbc3-d7c2-464f-a044-3cadeb220c10",
+      "deadline": "2026-12-31",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "DevOps Engineer",
+        "Kubernetes",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-09"
     },
     {
       "source": "FINN",
@@ -1069,6 +1114,20 @@
       "first_seen": "2026-12-18"
     },
     {
+      "source": "NAV",
+      "title": "Build Secure Azure Data Platforms",
+      "company": "Statkraft AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/5cf71f17-eeb5-4163-a094-6f55c3ceab98",
+      "deadline": "2027-01-22",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Terraform"
+      ],
+      "first_seen": "2026-12-30"
+    },
+    {
       "source": "FINN",
       "title": "Senior Platform Engineer",
       "company": "Visma Enterprise AS",
@@ -1162,51 +1221,6 @@
         "Cloud Engineer"
       ],
       "first_seen": "2026-12-16"
-    },
-    {
-      "source": "NAV",
-      "title": "Director Of Tech Security",
-      "company": "Headquarter Oslo - Strawberry",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/dbc66d9a-1e79-4d81-981a-0fd13bc513c6",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer",
-        "Cybersecurity Engineer"
-      ],
-      "first_seen": "2026-11-30"
-    },
-    {
-      "source": "NAV",
-      "title": "Senior LLM/AI Developer",
-      "company": "Kongsberg Norcontrol",
-      "location": "Horten",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/386d4530-20ca-417f-b324-3f2fecc8c95f",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "AI Engineer"
-      ],
-      "first_seen": "2026-12-07"
-    },
-    {
-      "source": "NAV",
-      "title": "Senior Platform Architect",
-      "company": "Kongsberg Norcontrol",
-      "location": "Horten",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/284dcbc3-d7c2-464f-a044-3cadeb220c10",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "DevOps Engineer",
-        "Kubernetes",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-12-09"
     },
     {
       "source": "FINN",
