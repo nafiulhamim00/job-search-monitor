@@ -1,20 +1,6 @@
 {
-  "generated_at": "2026-12-30T14:57:37.120919+00:00",
+  "generated_at": "2026-12-31T15:09:23.438408+00:00",
   "postings": [
-    {
-      "source": "NAV",
-      "title": "Master Data Engineer",
-      "company": "Headquarter Oslo - Strawberry",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/5f42b1cc-aa63-4d3b-8a66-d3285ac48c25",
-      "deadline": "2026-12-27",
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-12-03"
-    },
     {
       "source": "NAV",
       "title": "Software Engineer – Cloud Core | MUNU, MUNU AS",
@@ -105,6 +91,21 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-12-09"
+    },
+    {
+      "source": "NAV",
+      "title": "Teknisk GRC-sikkerhetsarkitekt / Cloud Security Architect",
+      "company": "Randstad Digital AS",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b0eaaea9-70e9-4284-89f3-07f75407e661",
+      "deadline": "2026-12-31",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cybersecurity Engineer",
+        "Terraform"
+      ],
+      "first_seen": "2026-12-31"
     },
     {
       "source": "FINN",
