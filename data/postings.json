@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:41:05.530210+00:00",
+  "generated_at": "2027-01-02T14:19:41.199094+00:00",
   "postings": [
     {
       "source": "NAV",
@@ -136,6 +136,35 @@
         "Platform Engineer"
       ],
       "first_seen": "2026-12-03"
+    },
+    {
+      "source": "NAV",
+      "title": "Lead Data Engineer, Recommerce",
+      "company": "Vend",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/4d635504-dd27-4643-9e50-ac5cff94650c",
+      "deadline": "2027-01-03",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer",
+        "Platform Engineer"
+      ],
+      "first_seen": "2026-12-07"
+    },
+    {
+      "source": "NAV",
+      "title": "Lead Data Engineer, Real Estate (FINN Eiendom)",
+      "company": "Vend",
+      "location": "Oslo",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b72338aa-af09-44a0-8953-8b0f44d948ed",
+      "deadline": "2027-01-03",
+      "job_type": "Full-time",
+      "english_ok": true,
+      "matched_keywords": [
+        "Cloud Engineer"
+      ],
+      "first_seen": "2026-12-08"
     },
     {
       "source": "FINN",
@@ -1193,35 +1222,6 @@
         "Cloud Engineer"
       ],
       "first_seen": "2026-12-16"
-    },
-    {
-      "source": "NAV",
-      "title": "Lead Data Engineer, Recommerce",
-      "company": "Vend",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/4d635504-dd27-4643-9e50-ac5cff94650c",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer",
-        "Platform Engineer"
-      ],
-      "first_seen": "2026-12-07"
-    },
-    {
-      "source": "NAV",
-      "title": "Lead Data Engineer, Real Estate (FINN Eiendom)",
-      "company": "Vend",
-      "location": "Oslo",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b72338aa-af09-44a0-8953-8b0f44d948ed",
-      "deadline": null,
-      "job_type": "Full-time",
-      "english_ok": true,
-      "matched_keywords": [
-        "Cloud Engineer"
-      ],
-      "first_seen": "2026-12-08"
     },
     {
       "source": "FINN",
